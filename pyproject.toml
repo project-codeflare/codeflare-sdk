@@ -1,6 +1,7 @@
 [project]
 name = "codeflare-sdk"
-version = "0.40.1"
+# The release workflow updates the version in [tool.poetry].
+dynamic = ["version"]
 
 [tool.poetry]
 name = "codeflare-sdk"
